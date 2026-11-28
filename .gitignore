@@ -1,0 +1,20 @@
+# Raw/derived input data
+/data/raw/
+*.pcap
+*.pcapng
+*.joblib
+*.pkl
+# Local environments and credentials
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+# New scratch outputs
+/local_runs/
