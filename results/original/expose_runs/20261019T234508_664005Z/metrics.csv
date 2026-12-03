@@ -1,0 +1,15 @@
+seed,experiment,calibration_mix,test_mix,target_fpr,calibration_fpr,calibration_fp,calibration_n,threshold,test_fpr,fp,tn,test_n,delta_pp,delta_vs_calibration_pp,fp_per_10000
+0,Hauptversuch_M0_kalibriert,M0,M0,0.01,0.01,10,1000,0.6292716683,0.016,16,984,1000,0.6,0.6,160
+0,Hauptversuch_M0_kalibriert,M0,M1,0.01,0.01,10,1000,0.6292716683,0.011,11,989,1000,0.1,0.1,110
+0,Hauptversuch_M0_kalibriert,M0,M2,0.01,0.01,10,1000,0.6292716683,0.007,7,993,1000,-0.3,-0.3,70
+0,Hauptversuch_M0_kalibriert,M0,M3,0.01,0.01,10,1000,0.6292716683,0.013,13,987,1000,0.3,0.3,130
+0,Passend_rekalibriert,M1,M1,0.01,0.01,10,1000,0.6277713943,0.012,12,988,1000,0.2,0.2,120
+0,Passend_rekalibriert,M2,M2,0.01,0.01,10,1000,0.6093062293,0.011,11,989,1000,0.1,0.1,110
+0,Passend_rekalibriert,M3,M3,0.01,0.01,10,1000,0.6084020676,0.019,19,981,1000,0.9,0.9,190
+0,Hauptversuch_M0_kalibriert,M0,M0,0.05,0.05,50,1000,0.5666583236,0.044,44,956,1000,-0.6,-0.6,440
+0,Hauptversuch_M0_kalibriert,M0,M1,0.05,0.05,50,1000,0.5666583236,0.05,50,950,1000,0,0,500
+0,Hauptversuch_M0_kalibriert,M0,M2,0.05,0.05,50,1000,0.5666583236,0.035,35,965,1000,-1.5,-1.5,350
+0,Hauptversuch_M0_kalibriert,M0,M3,0.05,0.05,50,1000,0.5666583236,0.037,37,963,1000,-1.3,-1.3,370
+0,Passend_rekalibriert,M1,M1,0.05,0.05,50,1000,0.5683801418,0.046,46,954,1000,-0.4,-0.4,460
+0,Passend_rekalibriert,M2,M2,0.05,0.05,50,1000,0.524276535,0.062,62,938,1000,1.2,1.2,620
+0,Passend_rekalibriert,M3,M3,0.05,0.05,50,1000,0.5371367359,0.061,61,939,1000,1.1,1.1,610

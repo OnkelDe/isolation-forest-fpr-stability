@@ -1,0 +1,1 @@
+Download CIC-IDS2017 MachineLearningCSV from https://www.unb.ca/cic/datasets/ids-2017.html and extract the two CSV files into data/raw/. Verify SHA-256 against manifests/thursday_original.json. Raw data are not included.

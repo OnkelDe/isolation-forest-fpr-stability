@@ -1,0 +1,15 @@
+experiment,calibration_mix,test_mix,target_fpr,mean_fpr,std_fpr,min_fpr,max_fpr,mean_delta_pp,n_seeds
+Hauptversuch_M0_kalibriert,M0,M0,0.01,0.01006,0.002087103256,0.0074,0.0136,0.006,10
+Hauptversuch_M0_kalibriert,M0,M0,0.05,0.0497,0.004744353369,0.044,0.0608,-0.03,10
+Hauptversuch_M0_kalibriert,M0,M1,0.01,0.01164,0.001974954289,0.0086,0.0146,0.164,10
+Hauptversuch_M0_kalibriert,M0,M1,0.05,0.0576,0.004617839803,0.0504,0.0668,0.76,10
+Hauptversuch_M0_kalibriert,M0,M2,0.01,0.00928,0.001993768069,0.007,0.012,-0.072,10
+Hauptversuch_M0_kalibriert,M0,M2,0.05,0.04254,0.002755277764,0.039,0.0472,-0.746,10
+Hauptversuch_M0_kalibriert,M0,M3,0.01,0.00616,0.0009082339395,0.0048,0.0076,-0.384,10
+Hauptversuch_M0_kalibriert,M0,M3,0.05,0.041,0.004170797952,0.0348,0.047,-0.9,10
+Passend_rekalibriert,M1,M1,0.01,0.00928,0.002207462092,0.0056,0.0138,-0.072,10
+Passend_rekalibriert,M1,M1,0.05,0.04716,0.005333166664,0.0386,0.0542,-0.284,10
+Passend_rekalibriert,M2,M2,0.01,0.00986,0.001496811426,0.0078,0.012,-0.014,10
+Passend_rekalibriert,M2,M2,0.05,0.04988,0.003947657533,0.0458,0.0584,-0.012,10
+Passend_rekalibriert,M3,M3,0.01,0.00896,0.001478136966,0.0064,0.0106,-0.104,10
+Passend_rekalibriert,M3,M3,0.05,0.04816,0.003133758836,0.0426,0.0528,-0.184,10

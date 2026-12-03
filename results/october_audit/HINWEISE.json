@@ -1,0 +1,22 @@
+{
+  "source_files": {
+    "metrics": "results\\original\\expose_runs\\20261020T001503_590510Z\\metrics.csv",
+    "gruppen_fpr": "results\\original\\expose_runs\\20261020T001503_590510Z\\gruppen_fpr.csv"
+  },
+  "original_export_schema": "nids_research.expose_study.run_expose",
+  "statistical_scope": "Explorativ, bedingt auf festen poolstratifizierten Flow-Split (split_seed=2026)",
+  "paired_test_unit": "Ein Seed-Lauf (gemeinsames Modell/Schwelle, verschiedene Testmischungen)",
+  "sample_dependence": "Ueberlappende Testflows moeglich; dieselben festen Pools ueber Wiederholungen",
+  "confidence_intervals": "95 % t-Intervalle und Bootstrap-Perzentilintervalle ueber Seed-Differenzen; keine block- oder cross-dataset-Intervalle",
+  "multiple_testing": "Holm separat je Testverfahren (t/Wilcoxon) und je Familie (sechs Haupt- bzw. sechs Rekalibrierungsvergleiche)",
+  "wilcoxon": "Ganzzahlige FP-Differenzen bzw. Differenzen absoluter FP-Zielabweichungen; 5000 Testflows",
+  "group_counts": "FP/N ueber Wiederholungen sind wiederholte Ziehungen, nicht einzigartige Flows",
+  "caution": "Keine Signifikanzbehauptung oder Datenuebertragung auf unabhaengige Netze ohne weitere Validierung",
+  "num_seeds": 10,
+  "targets": [
+    0.01,
+    0.05
+  ],
+  "num_bootstrap": 10000,
+  "recalibration_complete": true
+}

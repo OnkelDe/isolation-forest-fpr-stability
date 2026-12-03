@@ -1,0 +1,38 @@
+{
+  "raw_rows": 529918,
+  "exact_duplicates_removed": 26935,
+  "unique_rows": 502983,
+  "group_counts": {
+    "web": 180073,
+    "dns": 202137,
+    "other": 120773
+  },
+  "missing_cells": 56,
+  "nonfinite_numeric_cells": 610,
+  "timestamp_present": false,
+  "flow_id_present": false,
+  "feature_count": 76,
+  "split_group_counts": {
+    "train": {
+      "web": 108043,
+      "dns": 121282,
+      "other": 72463
+    },
+    "calibration": {
+      "web": 36015,
+      "dns": 40427,
+      "other": 24155
+    },
+    "test": {
+      "web": 36015,
+      "dns": 40428,
+      "other": 24155
+    }
+  },
+  "split_counts": {
+    "train": 301788,
+    "calibration": 100597,
+    "test": 100598
+  },
+  "split_overlap": 0
+}
