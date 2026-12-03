@@ -65,3 +65,22 @@ Earlier documentation is retained for provenance and may reference
 files that are not currently included.
 
 Raw network traffic datasets are not distributed in this repository.
+
+## Historical documentation
+
+The docs/ directory contains documentation from earlier project
+stages. Some referenced files and supplementary November results
+are not included in the current repository.
+
+The root README describes the current repository state.
+
+## Original experimental results
+
+The recovered October main experiment is available at:
+
+[Original results](results/original/expose_runs/20261020T001503_590510Z/)
+
+[Statistical reanalysis](results/october_audit/)
+
+[Recovery notes](RECOVERED_RESULTS.md)
+
